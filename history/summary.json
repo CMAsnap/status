@@ -159,10 +159,10 @@
     "icon": "https://icons.duckduckgo.com/ip3/app.cmasnap.com.ico",
     "slug": "actris",
     "status": "up",
-    "uptime": "98.54%",
-    "uptimeDay": "99.43%",
-    "uptimeWeek": "99.04%",
-    "uptimeMonth": "99.35%",
+    "uptime": "98.55%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "99.12%",
+    "uptimeMonth": "99.37%",
     "uptimeYear": "97.08%",
     "time": 240,
     "timeDay": 194,
@@ -220,8 +220,7 @@
       "2026-11-22": 43,
       "2026-11-29": 42,
       "2026-12-06": 101,
-      "2026-12-13": 89,
-      "2026-12-19": 8
+      "2026-12-13": 89
     }
   },
   {
@@ -440,7 +439,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/app.cmasnap.com.ico",
     "slug": "nwmls",
     "status": "up",
-    "uptime": "91.73%",
+    "uptime": "91.74%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "99.49%",
     "uptimeMonth": "90.98%",
@@ -714,11 +713,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/app.cmasnap.com.ico",
     "slug": "ccimls",
     "status": "down",
-    "uptime": "89.75%",
+    "uptime": "89.73%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "81.44%",
+    "uptimeYear": "81.41%",
     "time": 1750,
     "timeDay": 9661,
     "timeWeek": 33516,
@@ -749,7 +748,7 @@
       "2026-05-24": 36,
       "2026-05-31": 47,
       "2026-08-23": 27,
-      "2026-12-19": 88,
+      "2026-12-19": 257,
       "2026-12-18": 1440,
       "2026-12-17": 1440,
       "2026-12-16": 1440,
@@ -822,16 +821,16 @@
     "url": "https://app.cmasnap.com/api/listings?datasetId=realmls",
     "icon": "https://icons.duckduckgo.com/ip3/app.cmasnap.com.ico",
     "slug": "realmls",
-    "status": "up",
+    "status": "down",
     "uptime": "93.49%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "99.82%",
-    "uptimeMonth": "99.71%",
+    "uptimeDay": "99.92%",
+    "uptimeWeek": "99.81%",
+    "uptimeMonth": "99.70%",
     "uptimeYear": "94.50%",
     "time": 176,
-    "timeDay": 194,
-    "timeWeek": 152,
-    "timeMonth": 200,
+    "timeDay": 157,
+    "timeWeek": 148,
+    "timeMonth": 198,
     "timeYear": 172,
     "dailyMinutesDown": {
       "2026-01-16": 104,
@@ -889,7 +888,8 @@
       "2026-11-10": 1123,
       "2026-11-22": 80,
       "2026-12-06": 30,
-      "2026-12-13": 18
+      "2026-12-13": 18,
+      "2026-12-19": 1
     }
   },
   {
@@ -897,16 +897,16 @@
     "url": "https://app.cmasnap.com/api/listings?datasetId=maris",
     "icon": "https://icons.duckduckgo.com/ip3/app.cmasnap.com.ico",
     "slug": "maris",
-    "status": "up",
-    "uptime": "75.09%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "status": "down",
+    "uptime": "75.10%",
+    "uptimeDay": "99.93%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "91.82%",
-    "uptimeYear": "75.09%",
+    "uptimeYear": "75.10%",
     "time": 190,
-    "timeDay": 232,
-    "timeWeek": 194,
-    "timeMonth": 192,
+    "timeDay": 177,
+    "timeWeek": 186,
+    "timeMonth": 190,
     "timeYear": 190,
     "dailyMinutesDown": {
       "2026-02-22": 456,
@@ -1019,7 +1019,8 @@
       "2026-11-22": 1280,
       "2026-11-21": 1440,
       "2026-11-20": 843,
-      "2026-12-06": 21
+      "2026-12-06": 21,
+      "2026-12-19": 1
     }
   },
   {
@@ -1027,16 +1028,16 @@
     "url": "https://app.cmasnap.com/api/listings?datasetId=bcsmls",
     "icon": "https://icons.duckduckgo.com/ip3/app.cmasnap.com.ico",
     "slug": "bcsmls",
-    "status": "up",
+    "status": "down",
     "uptime": "91.91%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.95%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "99.86%",
     "uptimeYear": "91.91%",
     "time": 252,
-    "timeDay": 217,
+    "timeDay": 189,
     "timeWeek": 161,
-    "timeMonth": 180,
+    "timeMonth": 179,
     "timeYear": 252,
     "dailyMinutesDown": {
       "2026-02-22": 455,
@@ -1082,7 +1083,8 @@
       "2026-11-09": 1030,
       "2026-11-11": 500,
       "2026-11-10": 1233,
-      "2026-11-22": 62
+      "2026-11-22": 62,
+      "2026-12-19": 1
     }
   }
 ]
