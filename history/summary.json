@@ -443,16 +443,16 @@
     "url": "https://app.cmasnap.com/api/listings?datasetId=nwmls",
     "icon": "https://icons.duckduckgo.com/ip3/app.cmasnap.com.ico",
     "slug": "nwmls",
-    "status": "up",
+    "status": "down",
     "uptime": "91.73%",
-    "uptimeDay": "85.01%",
-    "uptimeWeek": "97.86%",
-    "uptimeMonth": "91.43%",
-    "uptimeYear": "76.15%",
-    "time": 221,
-    "timeDay": 189,
-    "timeWeek": 179,
-    "timeMonth": 186,
+    "uptimeDay": "84.76%",
+    "uptimeWeek": "97.82%",
+    "uptimeMonth": "91.45%",
+    "uptimeYear": "76.14%",
+    "time": 220,
+    "timeDay": 170,
+    "timeWeek": 171,
+    "timeMonth": 184,
     "timeYear": 245,
     "dailyMinutesDown": {
       "2026-01-16": 111,
@@ -578,7 +578,7 @@
       "2026-12-06": 64,
       "2026-12-13": 52,
       "2026-12-19": 184,
-      "2026-12-20": 32
+      "2026-12-20": 35
     }
   },
   {
@@ -756,7 +756,7 @@
       "2026-05-24": 36,
       "2026-05-31": 47,
       "2026-08-23": 27,
-      "2026-12-20": 737,
+      "2026-12-20": 746,
       "2026-12-19": 1440,
       "2026-12-18": 1440,
       "2026-12-17": 1440,
@@ -908,8 +908,8 @@
     "slug": "maris",
     "status": "down",
     "uptime": "75.14%",
-    "uptimeDay": "80.39%",
-    "uptimeWeek": "97.20%",
+    "uptimeDay": "79.71%",
+    "uptimeWeek": "97.10%",
     "uptimeMonth": "91.49%",
     "uptimeYear": "75.14%",
     "time": 193,
@@ -1030,7 +1030,7 @@
       "2026-11-20": 843,
       "2026-12-06": 21,
       "2026-12-19": 184,
-      "2026-12-20": 99
+      "2026-12-20": 108
     }
   },
   {
